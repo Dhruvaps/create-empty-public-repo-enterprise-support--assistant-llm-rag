@@ -1,0 +1,1 @@
+[{"id":"TKT-1042","owner":"deployment-team","priority":"P1","status":"in_progress","summary":"Customer API integration failing after config upgrade"},{"id":"TKT-1057","owner":"support","priority":"P2","status":"waiting_customer","summary":"HA failover validation pending customer window"}]
